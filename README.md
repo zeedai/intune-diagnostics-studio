@@ -214,3 +214,5 @@ intune-diagnostics-studio/
 This is a troubleshooting tool I built for my own use and learning.
 
 Always check the actual logs and understand the environment before making changes to production devices.
+
+Built by [Zahin Memon](https://zmemon.com/intune-architect/). I use these logs to trace failed enrolments and Autopilot builds.
